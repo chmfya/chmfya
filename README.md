@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Chimfya 👋
 
-<!--
-**chmfya/chmfya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and software developer who enjoys building things and figuring out how they work.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, Python, Dart
+- **Mobile Development:** Flutter
+- **Backend & Databases:** Supabase, PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Android Studio
+- **Interests:** Software Engineering, Cybersecurity, AI
+  
+## Projects
+
+### StudyBuddy
+A gamified study app that uses spaced repetition, mastery scoring and AI battle plans to help students study consistently.
+
+**Tech:** Flutter, Dart, Supabase
+
+### School System
+A school management application developed for Acquire Academy.
+
+**Tech:** Flutter, Dart, Supabase
+
+### Brux
+An AI agent designed to monitor, maintain, and assist with improving StudyBuddy.
+
+**Focus:** AI Agents, Automation, Software Maintenance
+
+### Scroll (Demo MVP)
+A self-development reading and listening application currently in its early development stage.
+
+Designed to let users read along with audio narration, track their reading progress, and resume exactly where they left off.
+
+**Status:** Early-stage demo MVP | Under Development
